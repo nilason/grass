@@ -77,7 +77,7 @@ else()
 
     set(GRASS_PYDIR "")
     if(NOT WITH_FHS)
-      set(GRASS_PYDIR ${GRASS_INSTALL_PYDIR_PATH})
+        set(GRASS_PYDIR ${GRASS_INSTALL_PYDIR_PATH})
     endif()
     configure_file(grass.py ${CMAKE_CURRENT_BINARY_DIR}/${START_UP} @ONLY)
     unset(GRASS_PYDIR)
