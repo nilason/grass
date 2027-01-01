@@ -450,6 +450,7 @@ const char *G_gui_wx_dir(void);
 const char *G_locale_dir(void);
 const char *G_misc_dir(void);
 const char *G_mkdoc_dir(void);
+char *G_normalize_path(const char *);
 
 /* handler.c */
 void G_add_error_handler(void (*)(void *), void *);
